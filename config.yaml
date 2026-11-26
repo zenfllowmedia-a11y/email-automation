@@ -1,0 +1,9 @@
+source:
+  type: csv
+  url: ""
+  range: ""
+  path: recipients.csv
+
+message_file: message.txt
+sender_name: "ZenFlow Media"
+delay_seconds: 5

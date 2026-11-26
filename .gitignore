@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+
+credentials.json
+token.json
+
+recipients.csv
+sent_log.csv
+
+.env
